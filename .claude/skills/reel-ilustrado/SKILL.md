@@ -68,4 +68,5 @@ Que revisar en el preview: subtitulos legibles y no tapan la accion; palabra cla
 - `numero`: `{"texto": "1450", "x": 0.3, "y": 0.85}` (numero grande que cuenta hacia arriba)
 - `pulsos`: `[[x, y]]` brillo rojo que late (dolor, punto caliente)
 - `pop`: false para quitar el micro-zoom de corte
+- `subtitulos_y`: posicion vertical (px, default 330) si el subtitulo tapa algo importante de esa escena
 Globales: `voz`, `velocidad`, `sfx` (whoosh en cada corte), `musica` (archivo), `volumen_musica`, `palabras_por_grupo`, `salida`.

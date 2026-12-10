@@ -39,7 +39,7 @@
         {
           "texto": "Lead scoring",
           "x": 0.5,
-          "y": 0.62
+          "y": 0.3
         }
       ],
       "prompt": "An old leather-bound ledger book open on a wooden desk under lamp light, with neat ruled columns, a fountain pen resting on it."
@@ -61,11 +61,12 @@
       "movimiento": "zoom-in",
       "pulsos": [
         [
-          0.72,
-          0.55
+          0.76,
+          0.5
         ]
       ],
-      "prompt": "Three vintage glass thermometers standing side by side on a wooden desk: the left one icy blue and low, the middle one half full amber, the right one full and glowing red hot."
+      "prompt": "Three vintage glass thermometers standing side by side on a wooden desk: the left one icy blue and low, the middle one half full amber, the right one full and glowing red hot.",
+      "subtitulos_y": 1600
     },
     {
       "texto": "El sistema te *ordena* la lista solo,",

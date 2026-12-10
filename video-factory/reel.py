@@ -150,7 +150,8 @@ def cmd_voz(guion_path):
         end = starts[i + 1] if i + 1 < len(scenes) else total
         tl_scenes.append({"start": round(starts[i], 3), "end": round(end, 3), "media": s["imagen"],
                           "move": s.get("movimiento", "zoom-in"), "labels": s.get("etiquetas", []),
-                          "number": s.get("numero"), "pulses": s.get("pulsos", []), "pop": s.get("pop", True)})
+                          "number": s.get("numero"), "pulses": s.get("pulsos", []), "pop": s.get("pop", True),
+                          "capY": s.get("subtitulos_y")})
     tl = {"fps": FPS, "duration": total, "audio_duration": dur, "scenes": tl_scenes, "groups": groups}
     (out / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False, indent=1), encoding="utf-8")
     unmatched = sum(1 for x in a if x not in b)
@@ -198,7 +199,7 @@ def mix_audio(g, tl, base, out):
         inputs += ["-stream_loop", "-1", "-i", str((base / g["musica"]).resolve())]
         vol = g.get("volumen_musica", 0.12)
         filters.append(f"[{n}:a]volume={vol},afade=t=out:st={tl['duration']-0.6}:d=0.6[m]"); labels.append("[m]"); n += 1
-    filters.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0,atrim=0:{tl['duration']}[a]")
+    filters.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0,apad,atrim=0:{tl['duration']}[a]")
     mixed = out / "audio.m4a"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(filters), "-map", "[a]",
                     "-c:a", "aac", "-b:a", "192k", str(mixed)], check=True)
@@ -232,7 +233,7 @@ def cmd_render(guion_path):
     final = base / (g.get("salida") or "reel.mp4")
     render_to(tl, out, [i / FPS for i in range(nframes)],
               ["-framerate", str(FPS), "-i", "-", "-i", str(audio), "-c:v", "libx264", "-preset", "medium", "-crf", "18",
-               "-pix_fmt", "yuv420p", "-c:a", "copy", "-shortest", "-movflags", "+faststart", str(final)])
+               "-pix_fmt", "yuv420p", "-c:a", "copy", "-t", f"{tl['duration']:.3f}", "-movflags", "+faststart", str(final)])
     print(f"Listo: {final}  ({tl['duration']:.1f}s, {nframes} frames)")
 
 
