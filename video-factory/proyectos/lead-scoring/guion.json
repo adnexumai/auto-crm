@@ -1,0 +1,102 @@
+{
+  "titulo": "Lead scoring en una pestaña",
+  "voz": "es-AR-TomasNeural",
+  "velocidad": "+10%",
+  "sfx": true,
+  "palabras_por_grupo": 3,
+  "estilo_imagen": "Semi-realistic 2D digital illustration, vertical 9:16, warm brown and amber palette, soft painterly shading, subtle paper texture, strong dark vignette, moody warm desk-lamp lighting, empty dark space in the upper third. No text, no letters, no numbers, no logos.",
+  "escenas": [
+    {
+      "texto": "Una sola 📊 *pestaña* de Google Sheets",
+      "imagen": "img/01.jpg",
+      "movimiento": "zoom-in",
+      "prompt": "Top-down view of a dark wooden office desk at night: a smartphone showing a messy spreadsheet, scattered yellow sticky notes, a coffee mug, a small desk lamp.",
+      "pop": false
+    },
+    {
+      "texto": "que te dice a qué *cliente* llamar hoy.",
+      "imagen": "img/02.jpg",
+      "movimiento": "paneo-arriba",
+      "prompt": "Close-up of a hand holding a smartphone showing a list of contacts; one row glows warm orange as if highlighted."
+    },
+    {
+      "texto": "Esto los *vendedores* no lo hacen *nunca,*",
+      "imagen": "img/03.jpg",
+      "movimiento": "quieto",
+      "prompt": "Top-down view of a salesman in a white shirt sitting at a wooden desk covered in piles of papers and folders, hand on his head, an old desk phone beside him."
+    },
+    {
+      "texto": "porque anotan todo 🧠 en la *cabeza.*",
+      "imagen": "img/04.jpg",
+      "movimiento": "zoom-out",
+      "prompt": "Side profile silhouette of a man's head, with dozens of small yellow sticky notes floating chaotically around it like a cloud."
+    },
+    {
+      "texto": "Se llama *lead scoring:*",
+      "imagen": "img/05.jpg",
+      "movimiento": "zoom-in",
+      "etiquetas": [
+        {
+          "texto": "Lead scoring",
+          "x": 0.5,
+          "y": 0.62
+        }
+      ],
+      "prompt": "An old leather-bound ledger book open on a wooden desk under lamp light, with neat ruled columns, a fountain pen resting on it."
+    },
+    {
+      "texto": "a cada cliente le ponés un *puntaje*",
+      "imagen": "img/06.jpg",
+      "movimiento": "paneo-der",
+      "numero": {
+        "texto": "100",
+        "x": 0.5,
+        "y": 0.8
+      },
+      "prompt": "Several paper index cards with small client portrait sketches laid in a row on a wooden desk, a hand placing a red stamp on one card."
+    },
+    {
+      "texto": "según qué tan 🔥 *caliente* está.",
+      "imagen": "img/07.jpg",
+      "movimiento": "zoom-in",
+      "pulsos": [
+        [
+          0.72,
+          0.55
+        ]
+      ],
+      "prompt": "Three vintage glass thermometers standing side by side on a wooden desk: the left one icy blue and low, the middle one half full amber, the right one full and glowing red hot."
+    },
+    {
+      "texto": "El sistema te *ordena* la lista solo,",
+      "imagen": "img/08.jpg",
+      "movimiento": "paneo-abajo",
+      "prompt": "A laptop on a wooden desk at night showing a clean organized table, rows sorted from glowing red at the top to cool blue at the bottom."
+    },
+    {
+      "texto": "y dejás de perseguir a quien *no* va a comprar.",
+      "imagen": "img/09.jpg",
+      "movimiento": "quieto",
+      "prompt": "A tired salesman in a white shirt running after a person in a coat who is walking away down a dim corridor, seen from behind."
+    },
+    {
+      "texto": "Lo usan las *empresas* grandes",
+      "imagen": "img/10.jpg",
+      "movimiento": "paneo-arriba",
+      "prompt": "A tall glass corporate office tower at night seen from street level looking up, many windows lit warm yellow."
+    },
+    {
+      "texto": "y casi ningún *negocio* local.",
+      "imagen": "img/11.jpg",
+      "movimiento": "zoom-in",
+      "prompt": "A small local neighborhood shop at night with a warm lit window, a shop owner behind the counter writing in a paper notebook."
+    },
+    {
+      "texto": "Si querés más trucos así, 👉 *seguime.*",
+      "imagen": "img/01.jpg",
+      "movimiento": "zoom-out",
+      "pop": false,
+      "nota": "Misma imagen que la escena 1 y termina en el mismo encuadre: el video hace loop sin que se note."
+    }
+  ]
+}

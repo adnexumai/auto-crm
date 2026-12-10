@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Fabrica de reels: scripts de Node/Python fuera de la app Next
+    "video-factory/**",
   ]),
 ]);
 
