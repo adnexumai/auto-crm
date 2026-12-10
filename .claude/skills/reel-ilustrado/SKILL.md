@@ -47,7 +47,7 @@ Opcional: cualquier escena puede ser un `.mp4` (clip de imagen-a-video de Kling/
 pip install edge-tts            # una vez
 python3 video-factory/reel.py voz video-factory/proyectos/<nombre>/guion.json
 ```
-Voz gratis `es-AR-TomasNeural` (o `es-AR-ElenaNeural`), `velocidad` "+8%" a "+12%". Genera `build/voz.mp3` + `build/timeline.json` (tiempos por palabra, grupos de subtitulos, inicio de cada escena). Revisar que diga "0 sin match exacto" o pocos.
+Voz gratis `es-AR-TomasNeural` (o `es-AR-ElenaNeural`). Ritmo viral medido en reels exitosos: ~220 palabras/min, voz masculina expresiva (~130 Hz) -> `velocidad` "+20%" a "+25%". Alternativas gratis mas parecidas al narrador viral tipico: `es-GQ-JavierNeural`, `es-ES-AlvaroNeural`, `es-MX-JorgeNeural`. Para mas expresividad: ElevenLabs (voz de la biblioteca o clon de la voz PROPIA del usuario; nunca clonar la voz de otro creador). Genera `build/voz.mp3` + `build/timeline.json` (tiempos por palabra, grupos de subtitulos, inicio de cada escena). Revisar que diga "0 sin match exacto" o pocos.
 En este contenedor el proxy necesita `SSL_CERT_FILE=/root/.ccr/ca-bundle.crt` (reel.py lo detecta solo).
 
 ## 4. Revisar y renderizar
